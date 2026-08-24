@@ -1,0 +1,34 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package codeptit;
+import java.util.Scanner;
+
+/**
+ *
+ * @author admin
+ */
+public class J01026 {
+
+    /**
+     * @param args the command line arguments
+     */
+    static boolean check_sqrt(int n)
+    {
+        int root = (int)Math.sqrt(n);
+        return (root * root == n);
+    }
+    public static void main(String[] args) {
+        // TODO code application logic here
+        Scanner sc = new Scanner(System.in);
+        int t = sc.nextInt();
+        while(t-- > 0)
+        {
+            int n = sc.nextInt();
+            if(check_sqrt(n)) System.out.println("YES");
+            else System.out.println("NO");
+        }
+    }
+    
+}
